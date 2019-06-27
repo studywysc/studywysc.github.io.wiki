@@ -1,0 +1,3 @@
+Welcome to the Wysc wiki!
+
+Full feature documentation will be noted down in this wiki for a clearer approach towards maximizing usage of Wysc.
